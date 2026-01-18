@@ -14,15 +14,14 @@ class Student extends Model
         'fname',
         'mname', 
         'lname',
-        'phone_number',
-        'fphone_number',
-        'mphone_number',
-        'parent_job',
+        'mother_fname',
+        'mother_lname',
+        'birth_date',
+        'birth_place',
         'national_id_number',
-        'certificate_9',
-        'certificate_12',
-        'location',
-        'image'
+        'image',
+        'khanah_name',
+        'khanah_number',
     ];
 
     /**
@@ -57,10 +56,26 @@ class Student extends Model
         return $this->certificate_12 ? asset('certificate_12' . $this->certificate_12) : null;
     }
 
+    public function contact()
+    {
+        return $this->hasOne(Contact::class);
+    }
+    public function parentInfo()
+    {
+        return $this->hasOne(ParentInfo::class);
+    }
+    public function academicRecord()
+    {
+        return $this->hasOne(AcademicRecord::class);
+    }
+    public function certificate(){
+        return $this->hasOne(Certificate::class);
+    }
     public function classSections()
 {
     return $this->belongsToMany(ClassSection::class, 'class_section_students')
                 ->withTimestamps();
 }
+
 }
 

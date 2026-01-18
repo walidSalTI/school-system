@@ -16,15 +16,14 @@ return new class extends Migration
             $table->string('fname');
             $table->string('mname')->nullable();
             $table->string('lname');
-            $table->string('phone_number')->unique()->nullable();
-            $table->string('fphone_number')->nullable();
-            $table->string('mphone_number')->nullable();
-            $table->string('parent_job')->nullable();
+            $table->string('mother_fname')->nullable();
+            $table->string('mother_lname')->nullable();
+            $table->date('birth_date')->nullable();
+            $table->string('birth_place')->nullable();
             $table->string('national_id_number')->unique()->nullable();
-            $table->string('certificate_9')->nullable();
-            $table->string('certificate_12')->nullable();
-            $table->text('location')->nullable();
             $table->string('image')->nullable();
+            $table->string('khanah_name')->nullable();
+            $table->string('khanah_number')->nullable();
             $table->timestamps();
         });
     }

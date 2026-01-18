@@ -12,7 +12,7 @@
                 <h1 class="text-2xl font-bold text-slate-800">الطلاب</h1>
                 <p class="text-slate-500 mt-1">إدارة بيانات الطلاب</p>
             </div>
-            <a href="{{ route('students.create') }}"
+            <a href="{{ route('students.create',1) }}"
                 class="inline-flex items-center justify-center gap-2 bg-blue-600 text-white px-4 py-2.5 rounded-lg hover:bg-blue-700 transition-colors font-medium">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
@@ -149,7 +149,7 @@
                                                 d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197m13.5-9a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z" />
                                         </svg>
                                         <p class="text-slate-500">لا يوجد طلاب حالياً</p>
-                                        <a href="{{ route('students.create') }}"
+                                        <a href="{{ route('students.create',1) }}"
                                             class="text-blue-600 hover:underline">إضافة طالب جديد</a>
                                     </div>
                                 </td>

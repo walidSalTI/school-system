@@ -54,7 +54,7 @@ Route::get('/students/create/{step}', [App\Http\Controllers\StudentController::c
 Route::post('/students/create-step-1', [App\Http\Controllers\StudentController::class, 'postStep1'])->name('students.postStep1');
 Route::post('/students/create-step-2', [App\Http\Controllers\StudentController::class, 'postStep2'])->name('students.postStep2');
 Route::post('/students/create-step-3', [App\Http\Controllers\StudentController::class, 'postStep3'])->name('students.postStep3');
-Route::post('/students/create-step-4', [App\Http\Controllers\StudentController::class, 'postStep4'])->name('students.postStep3');
+Route::post('/students/create-step-4', [App\Http\Controllers\StudentController::class, 'postStep4'])->name('students.postStep4');
 Route::post('/students', [App\Http\Controllers\StudentController::class, 'store'])->name('students.store');
 Route::get('/students/{student}', [App\Http\Controllers\StudentController::class, 'show'])->name('students.show');
 Route::get('/students/{student}/edit', [App\Http\Controllers\StudentController::class, 'edit'])->name('students.edit');
